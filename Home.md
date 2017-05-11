@@ -1,3 +1,5 @@
+# Class creation after typing only works on neko (not on js)
+
 Hello Community,
 
 why does the class creation via _Context.onAfterTyping()_ does not work on JavaScript?
@@ -7,7 +9,7 @@ It works on neko. So I assume, the error is not on my side.
 I have simplified the algorithm to analyse the process.
 
 
-**What the algorithm does**
+## What the algorithm does
 
 A class named 'NewClass' is given. It has a field that needs to be changed during compilation time after typing.
 
