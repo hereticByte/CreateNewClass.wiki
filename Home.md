@@ -6,6 +6,7 @@ It works on neko. So I assume, the error is not on my side.
 
 I have simplified the algorithm to analyse the process.
 
+
 **What the algorithm does**
 
 A class named 'NewClass' is given. It has a field that needs to be changed during compilation time after typing.
